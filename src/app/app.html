@@ -1,0 +1,90 @@
+<div class="conName">
+  <br>
+  <h1>{{ name }}</h1>
+  <hr>
+</div>
+
+<div class="conPerIn">
+  <br>
+  <h2>{{ section1 }}</h2>
+  <hr>
+  <table>
+    <tr>
+      <th>Age: </th>
+      <td>{{ age }}</td>
+    </tr>
+    <tr>
+      <th>Gender: </th>
+      <td>{{ gender }}</td>
+    </tr>
+    <tr>
+      <th>Date of Birth: </th>
+      <td>{{ dateBirth }}</td>
+    </tr>
+    <tr>
+      <th>Place of Birth: </th>
+      <td>{{ placeBirth }}</td>
+    </tr>
+    <tr>
+      <th>Contact No: </th>
+      <td>{{ contactNo }}</td>
+    </tr>
+    <tr>
+      <th>Baguio Address: </th>
+      <td [innerHTML]="address2600"></td>
+    </tr>
+  </table>
+</div>
+
+<div class="conEdu">
+  <h2>{{ section2 }}</h2>
+  <hr>
+  <table>
+    <tr>
+      <th>College: </th>
+      <td [innerHTML]="college"></td>
+    </tr>
+    <tr>
+      <th>High School: </th>
+      <td [innerHTML]="highSchool"></td>
+    </tr>
+    <tr>
+      <th>Elementary: </th>
+      <td [innerHTML]="elementary"></td>
+    </tr>
+  </table>
+</div>
+
+<div class="conAwards">
+  <h2>{{ section3 }}</h2>
+  <hr>
+  <table>
+    <tr>
+      <th>Champion: </th>
+      <td [innerHTML]="champion"></td>
+    </tr>
+    <tr>
+      <th>First Runner Up: </th>
+      <td [innerHTML]="firstRunnerUp"></td>
+    </tr>
+    <tr>
+      <th>Second Runner Up: </th>
+      <td [innerHTML]="secondRunnerUp"></td>
+    </tr>
+  </table>
+</div>
+
+<div class="conSkills">
+  <h2>{{ section4 }}</h2>
+  <hr>
+  <table>
+    <tr>
+      <th>Skills: </th>
+      <td [innerHTML]="skills"></td>
+    </tr>
+    <tr>
+      <th>Talents: </th>
+      <td [innerHTML]="talents"></td>
+    </tr>
+  </table>
+</div>
